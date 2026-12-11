@@ -1,0 +1,12 @@
+Third-party notices
+===================
+
+firmware/
+---------
+Derived from ESP32-C5 deauthentication firmware:
+  https://github.com/14790897/esp32c5-deauth
+
+MIT License
+Copyright (c) 2026 esp32c5-deauth contributors
+
+The MIT permission notice is reproduced in the repository LICENSE file.
