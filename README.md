@@ -10,7 +10,7 @@
 | --- | --- |
 | `firmware/` | ESP-IDF 固件（ESP32-C5，4MB flash） |
 | `android/legacy/` | Android 控制端（Java View，含已构建 APK） |
-| `docs/` | 界面设计稿 |
+| `docs/` | 界面设计稿、硬件照片 |
 
 ## 固件功能
 
@@ -46,9 +46,25 @@
 
 ## 硬件
 
-- ESP32-C5（双频 Wi-Fi 6 + BLE 5）
-- 4MB flash（当前固件约 1.3MB，单 app 分区）
-- USB Type-C（USB-Serial/JTAG 或 UART 桥）
+本项目在 **NiceMCU ESP32-C5 开发板**上验证（见下图）。
+
+![NiceMCU ESP32-C5 开发板](docs/hardware/niceMcu-esp32c5.jpg)
+
+| 项目 | 说明 |
+| --- | --- |
+| 模组 | ESP32-C5（丝印 `HF4` / `U0WDQ3X2`），双频 Wi-Fi 6（2.4 / 5 GHz）+ BLE 5 |
+| Flash | 4 MB（esptool 识别为 4MB，固件按 4MB 单 app 分区构建） |
+| 供电 / 下载 | USB-C（ESP32-C5 内置 USB-Serial/JTAG） |
+| 按键 | 板载 BOOT / RST 两个轻触按键 |
+| 天线 | IPEX（U.FL）外置天线座，可接 2.4/5G 天线 |
+| 扩展 | 两侧排针/半孔引出 GPIO，丝印含 IO、RST、3V3、5V |
+
+说明：
+
+- 该板没有板载 RGB / WS2812 灯，因此固件不包含灯效控制。
+- 开发板通常还有一颗硬连 3.3V 的电源指示灯，插电常亮，软件不可控。
+- 天线接口为 IPEX，实际测试时请接好对应频段天线，否则 5G 距离会明显变差。
+- 板子丝印与元件布局以实际批次为准，上图为本项目使用的实物。
 
 ## 构建
 
