@@ -11,6 +11,9 @@ local.properties
 *.elf
 *.map
 
+# the prebuilt console APK is intentionally tracked
+!android/legacy/c5-console.apk
+
 # firmware build
 firmware/build/
 sdkconfig
