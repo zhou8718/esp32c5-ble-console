@@ -1,0 +1,25 @@
+# build outputs
+build/
+.gradle/
+.idea/
+local.properties
+
+# binaries
+*.apk
+*.idsig
+*.bin
+*.elf
+*.map
+
+# firmware build
+firmware/build/
+sdkconfig
+sdkconfig.old
+
+# python
+__pycache__/
+*.pyc
+
+# os
+Thumbs.db
+.DS_Store
